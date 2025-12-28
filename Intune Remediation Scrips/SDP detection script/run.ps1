@@ -1,0 +1,1 @@
+.\SelfScan.exe "apiKey=1003.661521a34f4dac1b0fa9e3536b3855d4.9a6300cc2cb37c54852e10305a348dcf" "server=sdpondemand.manageengine.eu"

@@ -1,0 +1,20 @@
+<LayoutModificationTemplate xmlns:defaultlayout="http://schemas.microsoft.com/Start/2014/FullDefaultLayout" xmlns:start="http://schemas.microsoft.com/Start/2014/StartLayout" Version="1" xmlns="http://schemas.microsoft.com/Start/2014/LayoutModification">
+  <LayoutOptions StartTileGroupCellWidth="6" />
+  <DefaultLayoutOverride LayoutCustomizationRestrictionType="OnlySpecifiedGroups">
+    <StartLayoutCollection>
+      <defaultlayout:StartLayout GroupCellWidth="6">
+        <start:Group Name="Standard Applications">
+          <start:DesktopApplicationTile Size="2x2" Column="4" Row="0" DesktopApplicationLinkPath="%APPDATA%\Microsoft\Windows\Start Menu\Programs\System Tools\File Explorer.lnk" />
+          <start:DesktopApplicationTile Size="2x2" Column="4" Row="2" DesktopApplicationLinkPath="%APPDATA%\Microsoft\Windows\Start Menu\Programs\Unit 4.url" />
+          <start:Tile Size="2x2" Column="0" Row="0" AppUserModelID="Microsoft.CompanyPortal_8wekyb3d8bbwe!App" />
+          <start:DesktopApplicationTile Size="2x2" Column="0" Row="2" DesktopApplicationLinkPath="%APPDATA%\Microsoft\Windows\Start Menu\Programs\IT Service Portal.url" />
+          <start:DesktopApplicationTile Size="2x2" Column="2" Row="2" DesktopApplicationLinkPath="%APPDATA%\Microsoft\Windows\Start Menu\Programs\Near Miss Reporting.url" />
+          <start:Tile Size="2x2" Column="2" Row="0" AppUserModelID="Microsoft.WindowsCalculator_8wekyb3d8bbwe!App" />
+        </start:Group>
+        <start:Group Name="Office Applications">
+<start:DesktopApplicationTile DesktopApplicationID="Microsoft.Office.OUTLOOK.EXE.15" Row="2" Column="0" Size="2x2"/><start:DesktopApplicationTile DesktopApplicationID="Microsoft.Office.ONENOTE.EXE.15" Row="2" Column="2" Size="2x2"/><start:DesktopApplicationTile DesktopApplicationID="Microsoft.Office.POWERPNT.EXE.15" Row="0" Column="4" Size="2x2"/><start:DesktopApplicationTile DesktopApplicationID="com.squirrel.Teams.Teams" Row="2" Column="4" Size="2x2"/><start:DesktopApplicationTile DesktopApplicationID="Microsoft.Office.EXCEL.EXE.15" Row="0" Column="2" Size="2x2"/><start:DesktopApplicationTile DesktopApplicationID="Microsoft.Office.WINWORD.EXE.15" Row="0" Column="0" Size="2x2"/>
+        </start:Group>
+      </defaultlayout:StartLayout>
+    </StartLayoutCollection>
+  </DefaultLayoutOverride> 
+</LayoutModificationTemplate>

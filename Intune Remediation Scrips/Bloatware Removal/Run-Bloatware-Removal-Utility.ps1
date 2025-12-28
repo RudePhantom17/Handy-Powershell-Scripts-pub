@@ -1,0 +1,1 @@
+.\bloatware-Removal-Utilityv2.ps1 -silent -includelast '"HP Client Security Manager","HP Support Assistant","HP Setup"' 

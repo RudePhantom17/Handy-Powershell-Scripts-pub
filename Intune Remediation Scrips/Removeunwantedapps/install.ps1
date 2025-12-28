@@ -1,0 +1,1 @@
+powershell.exe -ExecutionPolicy bypass -file .\removewindowsapps.ps1

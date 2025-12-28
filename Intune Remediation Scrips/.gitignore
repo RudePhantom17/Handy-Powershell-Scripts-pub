@@ -1,0 +1,39 @@
+# Ignore PowerShell script logs and transcript files
+*.log
+*.txt
+*.csv
+
+# Ignore common temporary and backup files
+*.tmp
+*.bak
+*.old
+~$*
+
+# Ignore Windows and PowerShell specific temp files
+Thumbs.db
+Desktop.ini
+*.ps1xml
+
+# Ignore Intune Management Extension logs
+C:\ProgramData\Microsoft\IntuneManagementExtension\Logs\*
+
+# Ignore local test artifacts
+test-results/
+logs/
+output/
+*.transcript
+
+# Ignore VSCode settings and workspace files
+.vscode/
+*.code-workspace
+
+# Ignore user-specific files
+*.user
+*.suo
+
+# Ignore compiled Python files (if any scripts use Python)
+__pycache__/
+*.pyc
+
+# Ignore hidden system files
+.DS_Store

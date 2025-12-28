@@ -1,0 +1,1 @@
+Unregister-ScheduledTask -TaskName Service Desk Plus Self Scan -Confirm:$false
